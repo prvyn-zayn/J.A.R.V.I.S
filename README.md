@@ -22,7 +22,7 @@ The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
 A real-time voice AI that can hear, see, speak, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
 
 ✨ Overview
-Mark LVII gave the assistant work that carries on while you are not watching.  J.A.R.V.I.S makes it pick the right thing, look the part, and take the plugins built for the Academy as they are.
+J A.R.V.I.Sgave the assistant work that carries on while you are not watching.  J.A.R.V.I.S makes it pick the right thing, look the part, and take the plugins built for the Academy as they are.
 
 It reaches for the right tool. A bench of 110 real requests in seven languages, asked of the real Live model with the app's real prompt, found every place the assistant reached for the wrong tool — "thanks, that's all" shut it down, a greeting was saved as a fact about you, "close Steam" went to the game updater. Each cause was fixed where it lived: 90 % → 99–100 %, and still 31 of 31 with 28 Academy plugins installed beside it.
 
